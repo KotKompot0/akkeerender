@@ -1,0 +1,15 @@
+module akkeerender
+
+go 1.27.5
+
+require (
+	github.com/ebitengine/purego v0.11.3
+	github.com/hajimehoshi/ebiten/v2 v2.10.7
+	golang.org/x/sys v0.47.0
+)
+
+require (
+	github.com/ebitengine/gomobile v0.0.0-20260820040257-d11f821a26a6
+	github.com/ebitengine/hideconsole v1.0.0
+	golang.org/x/sync v0.22.0
+)

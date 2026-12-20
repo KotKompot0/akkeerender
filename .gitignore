@@ -1,0 +1,25 @@
+# Go build output
+/akkeerender
+/akkeerender.exe
+/build/
+/output/
+
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.lib
+*.exp
+
+# Images produced by the renderer
+*.tga
+
+# IDE
+.idea/
+.vscode/
+.vs/
+
+# OS
+.DS_Store
+Thumbs.db
